@@ -17,7 +17,7 @@ Day job is production planning at a global manufacturer of material-handling com
 
 Python (pandas, scikit-learn, FastAPI) · SQL · Power BI and DAX · Power Automate · SAP S/4HANA · Emulate3D · AutoCAD and Inventor
 
-BSc in Mechanical Engineering (2021) · Lean Six Sigma · MBA in progress (2027)
+BSc in Mechanical Engineering (2023) · Lean Six Sigma · MBA in progress (2027)
 
 Brazilian Portuguese native, English fluent.
 
