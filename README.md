@@ -1,26 +1,31 @@
 # Vinícius Santos
 
-Mechanical Engineer in production planning and control (PPCP), with a background in application engineering and a strong IT side: I build the scripts, integrations and data models that planning runs on, using Python, SQL, Power BI and SAP.
+Mechanical engineer in production planning and control (PPCP). I build the scripts, integrations and data models that planning runs on, using Python, SQL, Power BI, Power Automate and SAP.
 
-Day job is production planning at a global manufacturer of material-handling components, on SAP S/4HANA (PP, MM, SD, VC). Most of what I build starts as a spreadsheet someone maintains by hand and ends as a script, a Power BI model or a Power Automate flow nobody has to think about again. Before planning I spent four years in application engineering on conveyor and sortation projects: layout, throughput simulation in Emulate3D, BOM and quotation.
+Day job is production planning at a multinational manufacturer of industrial components, on SAP S/4HANA (PP, MM, SD, VC). Most of what I build starts as a spreadsheet someone maintains by hand and ends as a script, a Power BI model or a Power Automate flow nobody has to think about again. Before planning I worked in application engineering on conveyors and dynamic storage systems (pallet flow, carton flow): layout, throughput simulation in Emulate3D, BOM and quotation.
 
-## Projects
+Selected work, with the problem and the result for each project: [v-santos-eng.github.io](https://v-santos-eng.github.io)
 
-- **[unstep](https://github.com/v-santos-eng/unstep)**: turns dead STEP files back into parametric parts. Recovers design intent (named dimensions, standard holes, hole patterns, symmetry) into an open recipe format and rebuilds it with native features in Inventor. Python, OpenCascade.
-- **[forex-ml-trading](https://github.com/v-santos-eng/forex-ml-trading)**: ML trading stack for MetaTrader 5: validation without leakage, risk management, execution, monitoring.
-- **[quant-fx-research](https://github.com/v-santos-eng/quant-fx-research)**: strategy research with broker-measured costs and a pre-registered validation gate. Mostly negative results, reported as such.
-- **[autotrading-pipeline](https://github.com/v-santos-eng/autotrading-pipeline)**: dataset pipeline with causal features and embargoed walk-forward splits.
-- **[boq-export-consolidator](https://github.com/v-santos-eng/boq-export-consolidator)**: flattens configurator CSV exports into an incremental Excel workbook for Power BI.
-- **[forex-risk-analyzer](https://github.com/v-santos-eng/forex-risk-analyzer)**: position sizing and risk/return analysis with Brazilian tax modelling.
+## Engineering and automation
+
+- [boq-export-consolidator](https://github.com/v-santos-eng/boq-export-consolidator): flattens configurator CSV exports, one file per sales order or quotation, into an incremental Excel workbook that Power BI reads directly. Generic rewrite of a tool built at work, with invented sample data.
+
+## Trading research
+
+Side research, kept separate from the engineering work above. Each repository reports its own results, including the negative ones.
+
+- [quant-fx-research](https://github.com/v-santos-eng/quant-fx-research): systematic strategy research with broker-measured costs, a backtester reconciled against MetaTrader 5 and a pre-registered validation gate. Four intraday strategies failed the gate; the README says so.
+- [autotrading-pipeline](https://github.com/v-santos-eng/autotrading-pipeline): builds FX datasets for model training. Calendar filtering, multi-asset alignment, features computed from past data only, and walk-forward splits with an embargo gap.
+- [forex-risk-analyzer](https://github.com/v-santos-eng/forex-risk-analyzer): position sizing and risk analysis for forex trades, with Brazilian income tax (IR) and IOF inside the cost model.
 
 ## Tools
 
-Python (pandas, scikit-learn, FastAPI) · SQL · Power BI and DAX · Power Automate · SAP S/4HANA · Emulate3D · AutoCAD and Inventor
+Python (pandas, scikit-learn) · SQL · Power BI and DAX · Power Automate · SAP S/4HANA (PP, MM, SD, VC) · Emulate3D · AutoCAD · SolidWorks
 
-BSc in Mechanical Engineering (2023) · Lean Six Sigma · MBA in progress (2027)
+BSc in Mechanical Engineering, FHO (2023), active CREA-SP registration · Lean Six Sigma Black Belt · MBA in progress at FGV (2027)
 
-Brazilian Portuguese native, English fluent.
+Brazilian Portuguese native, English advanced.
 
 These are personal projects. No employer or customer data appears in any of them.
 
-São Paulo, Brazil · [LinkedIn](https://www.linkedin.com/in/vinicius-sag)
+Brazil · [LinkedIn](https://www.linkedin.com/in/vinicius-sag) · [Portfolio](https://v-santos-eng.github.io)
