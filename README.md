@@ -20,7 +20,7 @@ Side research, kept separate from the engineering work above. Each repository re
 
 ## Tools
 
-Python (pandas, scikit-learn) · SQL · Power BI and DAX · Power Automate · SAP S/4HANA (PP, MM, SD, VC) · Emulate3D · AutoCAD · SolidWorks
+Python (pandas, scikit-learn) · SQL · Power BI and DAX · Power Automate · SAP S/4HANA (PP, MM, SD, VC) · Emulate3D · AutoCAD · Inventor · SolidWorks
 
 BSc in Mechanical Engineering, FHO (2023), active CREA-SP registration · Lean Six Sigma Black Belt · MBA in progress at FGV (2027)
 
